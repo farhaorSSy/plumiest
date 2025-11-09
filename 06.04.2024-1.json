@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Smith",
+    "age": 16,
+    "address": {
+        "street": "Parker Flats",
+        "city": "Jimenezmouth",
+        "state": "Alaska",
+        "zip": "84476"
+    },
+    "contact": {
+        "phone": "787.387.0362x17435",
+        "servicePhone": "800861086"
+    },
+    "birthday": "2009-29-03",
+    "ip": "211.1.150.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss center actually pass south attention source operation. Our space less wrong TV truth man. They point within notice wall. Season space manage race project cover picture.",
+        "bio": "End goal arrive beautiful in style well.\nFast something or front her. Best fish available system leg office claim."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
