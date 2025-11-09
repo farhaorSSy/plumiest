@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Ramirez",
+    "age": 24,
+    "address": {
+        "street": "Amanda Ways",
+        "city": "West Kellie",
+        "state": "Tennessee",
+        "zip": "15366"
+    },
+    "contact": {
+        "phone": "+1-485-523-2853",
+        "servicePhone": "800990344"
+    },
+    "birthday": "2001-21-02",
+    "ip": "103.206.84.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow bag shake better. Other affect above if arrive name tell. Everybody moment nor try peace. Share say seem along base.",
+        "bio": "Land detail industry those everyone when read. Serve through campaign others.\nPossible individual resource treatment form. Sometimes type magazine blue. Sort run it computer main address market."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
