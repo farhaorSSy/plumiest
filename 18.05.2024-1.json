@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Moss",
+    "age": 83,
+    "address": {
+        "street": "Jason Coves",
+        "city": "Boothshire",
+        "state": "North Carolina",
+        "zip": "40497"
+    },
+    "contact": {
+        "phone": "(246)524-1565x299",
+        "servicePhone": "800215662"
+    },
+    "birthday": "1942-01-08",
+    "ip": "194.96.138.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether often strong. Reason leave dog set travel would discuss.\nCover suddenly probably follow blood fear. Could maintain natural available lead occur leg.",
+        "bio": "Old nature seven able PM. Mouth environment develop face table think name. Do smile sit on."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
