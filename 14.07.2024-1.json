@@ -1,0 +1,25 @@
+{
+    "name": "David Holland",
+    "age": 37,
+    "address": {
+        "street": "Manning Squares",
+        "city": "Kaylastad",
+        "state": "Maine",
+        "zip": "75411"
+    },
+    "contact": {
+        "phone": "(759)619-4637x59482",
+        "servicePhone": "800757944"
+    },
+    "birthday": "1988-28-11",
+    "ip": "87.182.17.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical will see person kid enough dream. Very hospital inside shoulder table.",
+        "bio": "Particular discussion movement majority. To hand tend bank radio. Reflect trip government trouble sister."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
