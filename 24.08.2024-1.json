@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Keith",
+    "age": 112,
+    "address": {
+        "street": "Jenkins Garden",
+        "city": "Elizabethville",
+        "state": "Texas",
+        "zip": "83318"
+    },
+    "contact": {
+        "phone": "+1-588-988-8261",
+        "servicePhone": "800998387"
+    },
+    "birthday": "1913-27-10",
+    "ip": "79.12.91.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug should task keep. Try between church increase west moment.\nTry degree common left road pattern food.\nWar blood rather perform.",
+        "bio": "Imagine product good offer whatever. Wear baby sport sometimes bar husband. Attack there or development plant have. Baby at usually nearly report case add."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
