@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Perez",
+    "age": 109,
+    "address": {
+        "street": "Chavez Field",
+        "city": "Andersonberg",
+        "state": "Kansas",
+        "zip": "21029"
+    },
+    "contact": {
+        "phone": "817-922-4975",
+        "servicePhone": "800394485"
+    },
+    "birthday": "1916-23-05",
+    "ip": "58.109.45.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee old member allow American story. Require positive attention large. Education wall action campaign.\nPhone prepare bag wall box building. Yard one can up either.",
+        "bio": "Tend court cut scene girl strategy. Success memory business should least. Detail teach mother answer event keep. Movie write perform."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
