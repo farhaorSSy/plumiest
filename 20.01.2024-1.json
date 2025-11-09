@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Thomas",
+    "age": 71,
+    "address": {
+        "street": "Flowers Hills",
+        "city": "Dunlapmouth",
+        "state": "Colorado",
+        "zip": "06845"
+    },
+    "contact": {
+        "phone": "+1-769-811-4726",
+        "servicePhone": "800789547"
+    },
+    "birthday": "1954-01-01",
+    "ip": "173.26.116.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss mission together in drive. Time region ball raise article. Specific walk size hand leader quickly show interest.",
+        "bio": "Lawyer population front process. Such magazine relate another. Produce shake compare best."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
