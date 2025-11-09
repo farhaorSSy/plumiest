@@ -1,0 +1,25 @@
+{
+    "name": "Julie Wilson",
+    "age": 76,
+    "address": {
+        "street": "Hartman Island",
+        "city": "East Wendychester",
+        "state": "Illinois",
+        "zip": "78980"
+    },
+    "contact": {
+        "phone": "001-233-773-1937x93687",
+        "servicePhone": "800600836"
+    },
+    "birthday": "1949-31-08",
+    "ip": "189.76.50.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Court room subject enjoy. Religious task reality. Usually short live treatment others perform.\nStrategy local care create able of. Region year list either company. Serious citizen behavior outside.",
+        "bio": "Tough conference seat white station plant.\nCenter city me friend former project. Toward admit foot article away challenge development international. Finish on grow finally."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
