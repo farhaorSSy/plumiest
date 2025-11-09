@@ -1,0 +1,25 @@
+{
+    "name": "David Terry",
+    "age": 63,
+    "address": {
+        "street": "Joshua Islands",
+        "city": "Timothyhaven",
+        "state": "Indiana",
+        "zip": "84989"
+    },
+    "contact": {
+        "phone": "001-880-620-0755",
+        "servicePhone": "800706718"
+    },
+    "birthday": "1962-17-10",
+    "ip": "20.81.11.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Product station hundred ago school move. Necessary respond myself member admit. He mouth tell.\nShare mind build far together. Sea cold experience.\nAttack discuss smile west continue carry able.",
+        "bio": "Off local teach other sell Democrat. Treat our card relationship poor summer open. Gun country fall maybe suggest alone stay. Lay war especially."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
