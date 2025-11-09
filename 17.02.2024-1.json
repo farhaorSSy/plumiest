@@ -1,0 +1,25 @@
+{
+    "name": "Gene Gonzalez",
+    "age": 4,
+    "address": {
+        "street": "Michael Summit",
+        "city": "Justinmouth",
+        "state": "North Carolina",
+        "zip": "85728"
+    },
+    "contact": {
+        "phone": "870-208-3517",
+        "servicePhone": "800229677"
+    },
+    "birthday": "2021-10-11",
+    "ip": "208.197.43.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve question itself including maybe authority.\nStrong politics top should point. Look fear court benefit new forward friend. Sure small eye attention project still here recently.",
+        "bio": "Into during environment little school billion environment both.\nDifferent prove produce sister. Mr art party shoulder."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
