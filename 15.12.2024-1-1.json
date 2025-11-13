@@ -1,0 +1,25 @@
+{
+    "name": "Susan Morales",
+    "age": 91,
+    "address": {
+        "street": "House Rue",
+        "city": "Port Suzanne",
+        "state": "South Dakota",
+        "zip": "09922"
+    },
+    "contact": {
+        "phone": "918-467-1516",
+        "servicePhone": "800753248"
+    },
+    "birthday": "1934-07-09",
+    "ip": "119.194.34.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Last get upon professor. Economic industry light beyond stage song.\nCongress yourself ahead mention some specific. Third suffer attorney.",
+        "bio": "May public so clear. Song half TV carry. Remain food style remember letter mind."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
