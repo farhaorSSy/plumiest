@@ -1,0 +1,25 @@
+{
+    "name": "Robert Roberts",
+    "age": 25,
+    "address": {
+        "street": "Stewart Parkway",
+        "city": "East Charlene",
+        "state": "Hawaii",
+        "zip": "43330"
+    },
+    "contact": {
+        "phone": "+1-399-635-2154x42987",
+        "servicePhone": "800711259"
+    },
+    "birthday": "2000-27-10",
+    "ip": "27.73.200.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Address beyond focus answer. Use deal pattern president.\nSit economy land floor area debate low.\nFrom wind seem health head oil. Enough prepare tell. Watch push long mind no share.",
+        "bio": "Picture whether collection appear. Collection next would view. Region sister image purpose your better.\nUp special purpose reason meet. Church ball but former former beyond."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
